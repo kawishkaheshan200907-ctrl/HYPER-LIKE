@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1b">
+<meta name="description" content="HYPER LIKES STORE - Free Fire Likes packages and ordering.">
+<title>HYPER LIKES STORE</title>
+<style>
+:root{--bg:#080d1b;--panel:#111a2d;--panel2:#17233b;--line:#263654;--text:#f5f7ff;--muted:#aab6ca;--blue:#398bff;--purple:#8955ff;--cyan:#38d8ef;--yellow:#ffd34e;--green:#20c786}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 5%,#24205b55,transparent 32%),var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}button,input,select,textarea{font:inherit}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080d1beF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.5px}.brandmark{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--purple));font-size:23px;box-shadow:0 8px 25px #527eff44}.brand small{display:block;font-size:9px;letter-spacing:3px;color:var(--muted);margin-top:3px}.links{display:flex;gap:22px;font-size:13px;color:#c4cee0}.links a:hover{color:var(--cyan)}.navright{display:flex;gap:9px;align-items:center}.lang,.menu{border:1px solid var(--line);background:var(--panel);color:white;padding:10px 12px;border-radius:9px;font-weight:700}.menu{display:none}
+.hero{padding:88px 0 72px;position:relative;overflow:hidden}.hero:after{content:"👍";position:absolute;right:7%;top:90px;font-size:clamp(100px,18vw,210px);opacity:.10;transform:rotate(-15deg);filter:drop-shadow(0 0 35px #398bff)}.pill{display:inline-block;padding:8px 13px;border:1px solid #3a6099;background:#14294a;border-radius:30px;color:#8dc3ff;font-size:11px;font-weight:800;letter-spacing:1.5px}.hero h1{font-size:clamp(38px,7vw,74px);line-height:1.04;letter-spacing:-2px;margin:22px 0;max-width:790px;position:relative;z-index:1}.grad{background:linear-gradient(100deg,#58b8ff,#9c72ff 60%,#42e3e4);background-clip:text;color:transparent}.hero p{color:var(--muted);line-height:1.8;max-width:590px;font-size:15px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 20px;border:0;border-radius:10px;background:linear-gradient(110deg,var(--blue),var(--purple));color:white;font-weight:800;font-size:13px;cursor:pointer;box-shadow:0 8px 25px #398bff33;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.btn.alt{background:#17243b;border:1px solid var(--line);box-shadow:none}.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:38px}.trust article{background:#111a2dbb;border:1px solid var(--line);border-radius:13px;padding:17px}.trust b{display:block;font-size:13px}.trust span{display:block;color:var(--muted);font-size:11px;margin-top:6px}
+.announcement{margin:8px auto 0;padding:13px 16px;border:1px solid #6553a5;background:linear-gradient(90deg,#1c2850,#291c4d);border-radius:12px;text-align:center;color:#e5ddff;font-size:13px}
+section{padding:68px 0}.heading{text-align:center;margin-bottom:34px}.eyebrow{font-size:11px;color:var(--cyan);font-weight:900;letter-spacing:3px}.heading h2{font-size:clamp(27px,5vw,40px);margin:10px 0}.heading p{font-size:13px;color:var(--muted);line-height:1.7}
+.packages{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.pkg{position:relative;overflow:hidden;padding:23px;background:linear-gradient(145deg,#17243d,#0e1729);border:1px solid var(--line);border-radius:16px;transition:.22s}.pkg:hover{transform:translateY(-5px);border-color:#589dff;box-shadow:0 14px 35px #0005}.pkg:before{content:"";position:absolute;width:130px;height:130px;border-radius:50%;background:var(--accent);filter:blur(75px);opacity:.18;right:-40px;top:-50px}.pkgicon{width:45px;height:45px;display:grid;place-items:center;background:#ffffff0c;border:1px solid #ffffff18;border-radius:13px;font-size:23px}.pkg h3{font-size:23px;margin:17px 0 5px}.sub{font-size:10px;letter-spacing:1px;color:var(--muted)}.price{font-size:28px;font-weight:900;margin:18px 0 14px}.details{display:grid;gap:9px;border-top:1px solid var(--line);padding-top:14px;color:#c5d1e4;font-size:12px}.details span{display:flex;justify-content:space-between;gap:8px}.details b{color:white}.pkg .btn{width:100%;margin-top:18px;padding:12px}
+.steps,.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.info{padding:23px;border:1px solid var(--line);background:var(--panel);border-radius:14px}.info .ico{font-size:25px}.info h3{font-size:15px;margin:13px 0 8px}.info p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+.checkout{background:linear-gradient(120deg,#101c34,#171633);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.formbox{max-width:760px;margin:auto;background:#0b1323;border:1px solid #304668;border-radius:18px;padding:25px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{margin-bottom:15px}.field.full{grid-column:1/-1}.field label{display:block;font-size:12px;color:#d4def0;font-weight:700;margin-bottom:8px}.field input,.field select,.field textarea{width:100%;background:#142139;color:white;border:1px solid #30415e;border-radius:9px;padding:13px;outline:none;min-height:46px}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #398bff20}.field option{background:#142139}.summary{display:flex;justify-content:space-between;align-items:center;padding:17px;background:#172b4c;border:1px solid #385b91;border-radius:11px;margin:4px 0 17px}.summary span{color:#c1d1e8;font-size:13px}.summary strong{font-size:24px;color:#8fc1ff}.payments{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:17px 0}.pay{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:16px}.pay h3{font-size:14px;margin:0 0 8px}.pay p{font-size:12px;color:var(--muted);line-height:1.7;margin:0;overflow-wrap:anywhere}.copy{border:1px solid #3c5b87;background:#1b3152;color:white;border-radius:7px;padding:8px 10px;margin-top:10px;font-size:11px;font-weight:700;cursor:pointer}.check{display:flex;align-items:flex-start;gap:10px;color:#c9d5e8;font-size:12px;line-height:1.6;margin:13px 0 18px}.check input{margin-top:3px;accent-color:var(--blue)}.submit{width:100%;min-height:52px;background:linear-gradient(100deg,#168c65,#20c786);border:0;border-radius:10px;color:white;font-weight:900;cursor:pointer}.note{text-align:center;color:var(--muted);font-size:11px;line-height:1.7;margin-top:13px}
+.trackbox{max-width:620px;margin:auto;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:23px}.trackrow{display:flex;gap:10px}.trackrow input{flex:1;min-width:0;background:#0c1526;border:1px solid var(--line);border-radius:9px;padding:13px;color:white}.result{margin-top:17px;padding:15px;background:#0b1425;border-radius:10px;display:none}.status{display:inline-block;background:#473d17;color:#ffe28a;padding:6px 10px;border-radius:30px;font-size:11px;font-weight:800}
+.faq{max-width:800px;margin:auto;display:grid;gap:10px}.faq details{background:var(--panel);border:1px solid var(--line);padding:16px;border-radius:11px}.faq summary{font-weight:700;font-size:13px;cursor:pointer}.faq p{font-size:12px;line-height:1.8;color:var(--muted)}
+.contact{padding:35px 20px;text-align:center;background:linear-gradient(120deg,#162d51,#281d50);border:1px solid #46568c;border-radius:18px}.contact h2{font-size:28px}.contact p{color:#c2cce0;font-size:13px;line-height:1.8}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:11px;line-height:1.9}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.toast{position:fixed;z-index:30;bottom:22px;left:50%;transform:translate(-50%,100px);opacity:0;background:#1b2b46;border:1px solid #496a9a;border-radius:10px;padding:12px 18px;font-size:12px;transition:.25s;max-width:90%;text-align:center}.toast.show{transform:translate(-50%,0);opacity:1}
+@media(max-width:850px){.packages{grid-template-columns:repeat(2,1fr)}.links{display:none;position:absolute;top:72px;left:0;right:0;padding:20px;background:#0a1120;border-bottom:1px solid var(--line);flex-direction:column}.links.open{display:flex}.menu{display:block}.trust{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.hero{padding:65px 0 50px}.hero:after{right:-20px;top:35px;font-size:115px}.hero h1{letter-spacing:-1.3px}.packages,.steps,.info-grid{grid-template-columns:1fr}.grid,.payments{grid-template-columns:1fr}.formbox{padding:17px}.trackrow{flex-direction:column}.trust{gap:9px}.trust article{padding:13px}section{padding:55px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="brandmark">H</span><span>HYPER LIKES<small>PREMIUM STORE</small></span></a>
+    <nav class="links" id="navLinks">
+      <a href="#home" data-en="Home" data-si="මුල් පිටුව">Home</a>
+      <a href="#packages" data-en="Packages" data-si="පැකේජ">Packages</a>
+      <a href="#how" data-en="How It Works" data-si="ඇණවුම් කරන ආකාරය">How It Works</a>
+      <a href="#tracking" data-en="Track Order" data-si="Order සොයන්න">Track Order</a>
+      <a href="#faq" data-en="FAQ" data-si="ප්‍රශ්න">FAQ</a>
+      <a href="#contact" data-en="Contact" data-si="සම්බන්ධ වන්න">Contact</a>
+    </nav>
+    <div class="navright"><button class="lang" id="langBtn" type="button">සිංහල</button><button class="menu" type="button" onclick="toggleMenu()" aria-label="Open menu">☰</button></div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap">
+    <span class="pill">⚡ HYPER GAMING SERVICES</span>
+    <h1>BOOST YOUR<br><span class="grad">FREE FIRE PROFILE</span></h1>
+    <p data-en="Get your profile likes with HYPER LIKES STORE. Choose a package, review the delivery estimate and place your order through WhatsApp." data-si="HYPER LIKES STORE සමඟ ඔබගේ Free Fire Profile එකට Likes ලබාගන්න. පැකේජයක් තෝරා Delivery කාලය බලා WhatsApp හරහා ඇණවුම් කරන්න.">Get your profile likes with HYPER LIKES STORE. Choose a package, review the delivery estimate and place your order through WhatsApp.</p>
+    <div class="actions"><a class="btn" href="#packages" data-en="ORDER NOW →" data-si="දැන් ඇණවුම් කරන්න →">ORDER NOW →</a><a class="btn alt" href="#how" data-en="HOW IT WORKS" data-si="ක්‍රියා කරන ආකාරය">HOW IT WORKS</a></div>
+    <div class="trust">
+      <article><b>🛒 Easy Ordering</b><span data-en="Simple package selection" data-si="පහසු පැකේජ තේරීම">Simple package selection</span></article>
+      <article><b>🗓️ Delivery Estimates</b><span data-en="Clear estimated time" data-si="පැහැදිලි ඇස්තමේන්තු කාලය">Clear estimated time</span></article>
+      <article><b>💳 Payment Options</b><span>Ez Cash / Binance Pay</span></article>
+      <article><b>💬 Support</b><span data-en="Contact admin on WhatsApp" data-si="WhatsApp හරහා Admin අමතන්න">Contact admin on WhatsApp</span></article>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="announcement" id="announcement">📢 Welcome to HYPER LIKES STORE — Please check delivery estimates before ordering.</div></div>
+
+<section id="packages">
+  <div class="wrap">
+    <div class="heading"><div class="eyebrow">OUR PACKAGES</div><h2 data-en="Choose Your Likes" data-si="ඔබගේ Likes පැකේජය තෝරන්න">Choose Your Likes</h2><p data-en="All nine packages with their estimated delivery schedules." data-si="Delivery කාලය සමඟ පැකේජ නවයම මෙහි ඇත.">All nine packages with their estimated delivery schedules.</p></div>
+    <div class="packages" id="packageList"></div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="heading"><div class="eyebrow">SIMPLE PROCESS</div><h2 data-en="How It Works" data-si="ඇණවුම් කරන ආකාරය">How It Works</h2><p data-en="Follow these steps to place your order." data-si="ඔබගේ ඇණවුම ලබාදීමට මෙම පියවර අනුගමනය කරන්න.">Follow these steps to place your order.</p></div>
+    <div class="steps">
+      <article class="info"><div class="ico">👍</div><h3>01. Choose Package</h3><p>Select the Likes package you need and check its price and estimated delivery.</p></article>
+      <article class="info"><div class="ico">💳</div><h3>02. Make Payment</h3><p>Pay using Ez Cash or Binance Pay and keep your transaction reference.</p></article>
+      <article class="info"><div class="ico">💬</div><h3>03. Confirm on WhatsApp</h3><p>Submit the order form and send the prepared order message to our admin.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="checkout" id="order">
+  <div class="wrap">
+    <div class="heading"><div class="eyebrow">SECURE YOUR ORDER</div><h2 data-en="Place Your Order" data-si="ඔබගේ ඇණවුම ලබාදෙන්න">Place Your Order</h2><p data-en="Enter your details carefully. Your order message will open in WhatsApp." data-si="විස්තර නිවැරදිව ඇතුළත් කරන්න. ඔබගේ Order පණිවිඩය WhatsApp හි විවෘත වේ.">Enter your details carefully. Your order message will open in WhatsApp.</p></div>
+    <div class="formbox">
+      <form id="orderForm">
+        <div class="grid">
+          <div class="field"><label for="customerName">Customer Name *</label><input id="customerName" maxlength="60" required placeholder="Your name"></div>
+          <div class="field"><label for="playerUID">Free Fire Player UID *</label><input id="playerUID" inputmode="numeric" maxlength="20" required placeholder="Player UID"></div>
+          <div class="field"><label for="customerPhone">Your WhatsApp Number *</label><input id="customerPhone" inputmode="tel" maxlength="16" required placeholder="07XXXXXXXX"></div>
+          <div class="field"><label for="selectedPackage">Selected Package *</label><select id="selectedPackage" required><option value="">Choose package</option></select></div>
+          <div class="field"><label for="paymentMethod">Payment Method *</label><select id="paymentMethod" required><option value="">Choose payment method</option><option>Ez Cash</option><option>Binance Pay</option></select></div>
+          <div class="field"><label for="transactionRef">Transaction Reference *</label><input id="transactionRef" maxlength="100" required placeholder="Payment reference"></div>
+        </div>
+        <div class="summary"><span>ESTIMATED TOTAL</span><strong id="totalPrice">LKR 0</strong></div>
+        <div class="summary"><span>ESTIMATED DELIVERY</span><strong id="deliveryTime" style="font-size:17px">—</strong></div>
+        <div class="payments">
+          <div class="pay"><h3>🟢 Ez Cash</h3><p>Payment Number<br><strong id="ezNumber">0761254460</strong></p><button class="copy" type="button" onclick="copyText('0761254460')">COPY NUMBER</button></div>
+          <div class="pay"><h3>🟡 Binance Pay</h3><p>Binance Pay ID<br><strong id="binanceId">967391179</strong></p><button class="copy" type="button" onclick="copyText('967391179')">COPY PAY ID</button></div>
+        </div>
+        <label class="check"><input type="checkbox" id="confirmUID" required><span>I confirm that my Free Fire UID and order information are correct.</span></label>
+        <button class="submit" type="submit" id="submitBtn">CONFIRM MY ORDER → WHATSAPP</button>
+        <p class="note">Payment is not verified automatically. Admin must check your payment. Estimated delivery times are not instant-delivery guarantees. You must press SEND in WhatsApp to submit your message.</p>
+      </form>
+      <div id="successBox" class="result" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="tracking">
+  <div class="wrap">
+    <div class="heading"><div class="eyebrow">ORDER INFORMATION</div><h2 data-en="Track Your Order" data-si="ඔබගේ Order එක සොයන්න">Track Your Order</h2><p data-en="Enter the Order ID shown after placing an order on this browser." data-si="Order එක ලබාදුන් පසු පෙන්වන Order ID එක ඇතුළත් කරන්න.">Enter the Order ID shown after placing an order on this browser.</p></div>
+    <div class="trackbox"><div class="trackrow"><input id="trackId" placeholder="Example: HYP-123456"><button class="btn" type="button" onclick="trackOrder()">TRACK ORDER</button></div><div class="result" id="trackResult"></div><p class="note">This offline preview can only find orders saved in this browser. Public, secure tracking across devices requires a backend.</p></div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="heading"><div class="eyebrow">HELP CENTER</div><h2>Frequently Asked Questions</h2></div>
+    <div class="faq">
+      <details><summary>How do I place an order?</summary><p>Choose a package, enter your Free Fire UID and contact details, select a payment method, then confirm. WhatsApp opens with your order details. Press SEND to contact the admin.</p></details>
+      <details><summary>How long does delivery take?</summary><p>Each package shows an estimated delivery duration. Delivery is not instant and the estimate may vary. Contact admin if you need an update.</p></details>
+      <details><summary>Is payment verified automatically?</summary><p>No. Submitting an order does not verify payment. The admin must check the transaction.</p></details>
+      <details><summary>Can I track my order?</summary><p>This single-device preview stores orders in the browser used to place them. Online tracking across devices requires Firebase or another secure backend.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact"><h2>HYPER LIKES STORE</h2><p>Your Gaming Profile, Our Service.<br>WhatsApp: 0752993661</p><a class="btn" href="https://wa.me/94752993661" target="_blank" rel="noopener">CONTACT ADMIN →</a></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap foot"><div><strong style="color:white">HYPER LIKES STORE</strong><br>Your Gaming Profile, Our Service.<br>© <span id="year"></span> HYPER LIKES STORE.</div><div>Independent reseller. Not officially affiliated with or endorsed by Garena.<br><a href="#faq">FAQ</a> · <a href="#contact">Contact</a></div></div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+const CONFIG = {
+  whatsapp: "94752993661",
+  ezCash: "0761254460",
+  binancePay: "967391179",
+  currency: "LKR",
+  packages: [
+    {id:"p440",name:"440 Likes",likes:440,price:199,days:2,daily:220,accent:"#42a5ff",active:true},
+    {id:"p1000",name:"1,000 Likes",likes:1000,price:399,days:5,daily:200,accent:"#8b6bff",active:true},
+    {id:"p2200",name:"2,200 Likes",likes:2200,price:799,days:10,daily:220,accent:"#30d5df",active:true},
+    {id:"p3300",name:"3,300 Likes",likes:3300,price:1099,days:15,daily:220,accent:"#ff9b55",active:true},
+    {id:"p5000",name:"5,000 Likes",likes:5000,price:1599,days:23,daily:220,accent:"#ffd34e",active:true},
+    {id:"p6600",name:"6,600 Likes",likes:6600,price:1999,days:30,daily:220,accent:"#ff6caa",active:true},
+    {id:"p10000",name:"10,000 Likes",likes:10000,price:2999,days:46,daily:220,accent:"#65d69c",active:true},
+    {id:"p13200",name:"13,200 Likes",likes:13200,price:3799,days:60,daily:220,accent:"#9d8bff",active:true},
+    {id:"p20000",name:"20,000 Likes",likes:20000,price:5499,days:91,daily:220,accent:"#ef8bff",active:true}
+  ]
+};
+const ORDER_KEY = "hyper_likes_orders_v1";
+let language = "en";
+const $ = id => document.getElementById(id);
+const money = n => Number(n).toLocaleString("en-US");
+
+function renderPackages(){
+  const list=$("packageList"), select=$("selectedPackage");
+  const previous=select.value;
+  list.replaceChildren();
+  select.innerHTML='<option value="">Choose package</option>';
+  CONFIG.packages.filter(p=>p.active).forEach((p,i)=>{
+    const opt=document.createElement("option");
+    opt.value=p.id;opt.textContent=p.name+" — LKR "+money(p.price);
+    select.appendChild(opt);
+    const card=document.createElement("article");card.className="pkg";card.style.setProperty("--accent",p.accent);
+    const icon=document.createElement("div");icon.className="pkgicon";icon.textContent="👍";
+    const title=document.createElement("h3");title.textContent=p.name;
+    const sub=document.createElement("div");sub.className="sub";sub.textContent="FREE FIRE PROFILE LIKES";
+    const price=document.createElement("div");price.className="price";price.textContent="LKR "+money(p.price);
+    const details=document.createElement("div");details.className="details";
+    const d1=document.createElement("span");d1.innerHTML="Estimated delivery <b>"+p.days+" Days</b>";
+    const d2=document.createElement("span");d2.innerHTML="Approx. daily likes <b>"+money(p.daily)+"</b>";
+    details.append(d1,d2);
+    const button=document.createElement("button");button.className="btn";button.type="button";button.textContent="ORDER NOW →";
+    button.addEventListener("click",()=>{select.value=p.id;updateSummary();$("order").scrollIntoView({behavior:"smooth"});});
+    card.append(icon,title,sub,price,details,button);list.appendChild(card);
+  });
+  if(previous && CONFIG.packages.some(p=>p.id===previous&&p.active))select.value=previous;
+  updateSummary();
+}
+function getSelected(){return CONFIG.packages.find(p=>p.id===$("selectedPackage").value&&p.active)}
+function updateSummary(){const p=getSelected();$("totalPrice").textContent="LKR "+money(p?p.price:0);$("deliveryTime").textContent=p?p.days+" Days":"—"}
+$("selectedPackage").addEventListener("change",updateSummary);
+
+function getOrders(){try{const x=JSON.parse(localStorage.getItem(ORDER_KEY)||"[]");return Array.isArray(x)?x:[]}catch(e){return []}}
+function saveOrders(orders){localStorage.setItem(ORDER_KEY,JSON.stringify(orders))}
+function makeOrderId(){return "HYP-"+Date.now().toString().slice(-8)+"-"+Math.floor(100+Math.random()*900)}
+$("orderForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  const name=$("customerName").value.trim(),uid=$("playerUID").value.trim(),phone=$("customerPhone").value.trim();
+  const p=getSelected(),method=$("paymentMethod").value,ref=$("transactionRef").value.trim();
+  if(name.length<2)return toast("Please enter your name.");
+  if(!/^\d{5,20}$/.test(uid))return toast("Enter a valid numeric Free Fire UID.");
+  if(!/^[+0-9][0-9\s-]{7,15}$/.test(phone))return toast("Enter a valid WhatsApp number.");
+  if(!p)return toast("Please select an available package.");
+  if(!method)return toast("Select a payment method.");
+  if(ref.length<3)return toast("Enter your payment transaction reference.");
+  if(!$("confirmUID").checked)return toast("Please confirm your UID and order details.");
+  const order={id:makeOrderId(),name,uid,phone,package:{id:p.id,name:p.name,likes:p.likes,price:p.price,days:p.days,daily:p.daily},method,reference:ref,status:"Order Received",createdAt:new Date().toISOString()};
+  try{const orders=getOrders();orders.unshift(order);saveOrders(orders)}catch(err){return toast("Could not save order in this browser.");}
+  $("successBox").style.display="block";
+  $("successBox").innerHTML="";
+  const h=document.createElement("h3");h.textContent="✓ ORDER CREATED";
+  const para=document.createElement("p");para.textContent="Order ID: "+order.id+" · "+order.package.name+" · LKR "+money(order.package.price)+" · Estimated "+order.package.days+" days";
+  const status=document.createElement("p");status.textContent="Payment status: Pending admin verification.";
+  const wa=document.createElement("a");wa.className="btn";wa.href=makeWhatsAppUrl(order);wa.target="_blank";wa.rel="noopener";wa.textContent="OPEN WHATSAPP ORDER →";
+  const track=document.createElement("button");track.className="btn alt";track.style.marginLeft="8px";track.textContent="TRACK ORDER";track.type="button";track.onclick=()=>{$("trackId").value=order.id;trackOrder();$("tracking").scrollIntoView({behavior:"smooth"})};
+  $("successBox").append(h,para,status,wa,track);
+  $("trackId").value=order.id;
+  window.open(makeWhatsAppUrl(order),"_blank","noopener");
+  toast("Order saved in this browser. Press SEND in WhatsApp.");
+});
+function makeWhatsAppUrl(o){
+  const message=`Hello HYPER LIKES STORE!\n\nI have placed a new Free Fire Likes order.\n\nORDER DETAILS:\n\nOrder ID: ${o.id}\nCustomer Name: ${o.name}\nFree Fire UID: ${o.uid}\nWhatsApp Number: ${o.phone}\nSelected Package: ${o.package.name}\nLike Quantity: ${money(o.package.likes)}\nTotal Amount: LKR ${money(o.package.price)}\nEstimated Delivery: ${o.package.days} Days\nPayment Method: ${o.method}\nPayment Reference: ${o.reference}\n\nPayment Status: PENDING ADMIN VERIFICATION\n\nPlease verify my order.\nThank you!\nHYPER LIKES STORE`;
+  return "https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(message);
+}
+function trackOrder(){
+  const id=$("trackId").value.trim(),result=$("trackResult");result.style.display="block";result.replaceChildren();
+  if(!id){result.textContent="Enter your Order ID.";return}
+  const order=getOrders().find(o=>o.id.toLowerCase()===id.toLowerCase());
+  if(!order){result.textContent="Order not found in this browser. This offline version cannot search orders from other devices.";return}
+  const title=document.createElement("strong");title.textContent=order.id;
+  const details=document.createElement("p");details.textContent=order.package.name+" · LKR "+money(order.package.price)+" · "+order.package.days+" days estimated";
+  const state=document.createElement("span");state.className="status";state.textContent=order.status+" · Payment pending admin verification";
+  const date=document.createElement("p");date.className="note";date.textContent="Placed: "+new Date(order.createdAt).toLocaleString();
+  result.append(title,details,state,date);
+}
+function copyText(text){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(()=>toast("Copied!")).catch(()=>toast("Copy unavailable. Please copy manually: "+text))}else{const t=document.createElement("textarea");t.value=text;document.body.appendChild(t);t.select();try{document.execCommand("copy");toast("Copied!")}catch(e){toast("Please copy: "+text)}t.remove()}}
+let toastTimer;
+function toast(msg){const el=$("toast");el.textContent=msg;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),3200)}
+function toggleMenu(){$("navLinks").classList.toggle("open")}
+document.querySelectorAll(".links a").forEach(a=>a.addEventListener("click",()=>$("navLinks").classList.remove("open")));
+function toggleLanguage(){
+  language=language==="en"?"si":"en";
+  document.querySelectorAll("[data-en]").forEach(el=>el.textContent=el.dataset[language]);
+  $("langBtn").textContent=language==="en"?"සිංහල":"English";
+}
+$("langBtn").addEventListener("click",toggleLanguage);
+$("ezNumber").textContent=CONFIG.ezCash;$("binanceId").textContent=CONFIG.binancePay;
+$("year").textContent=new Date().getFullYear();
+renderPackages();
+</script>
+</body>
+</html>
